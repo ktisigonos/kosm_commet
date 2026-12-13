@@ -43,3 +43,27 @@ folder, else the `commet` command.
 | `color_scheme` | every key of Commet's `colorScheme` in Zig casing: `seed` and `dynamic_scheme_variant`, Material 3's roles (`primary`, `on_primary`, `primary_container`, ..., `surface_container_highest`, `inverse_surface`, `shadow`, `scrim`, `surface_tint`), `links` and `code_highlight`; null leaves each color to the base |
 | `foundation_color` | null: the base's; `from`: the background role |
 | `settings` | `caulk_borders`, `caulk_stroke_thickness`, `caulk_border_radius`, `caulk_padding`, `shadow_blur_radius`; Commet replaces the base's with these, so null is off or 0; `from`: borders 1 px round in dark mode, as Commet's Dark |
+
+# ☦
+
+```
+   Ὤ
+ Ὁ   Ν
+Ι̅Ϲ̅ │ Χ̅Ϲ̅
+───┼───
+ΝΙ │ ΚΑ
+   ☦
+```
+
+Εἰς δόξαν τοῦ Θεοῦ<br>
+*To the glory of God*
+
+Τῇ Ὑπεραγίᾳ Θεοτόκῳ δόξα<br>
+*Glory to the Most Holy Theotokos*
+
+Δόξα τῷ Θεῷ πάντων ἕνεκεν<br>
+*Glory to God for all things*
+
+ΑΜΗΝ
+
+☦
